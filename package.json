@@ -22,12 +22,12 @@
 		"postinstall": "command -v lefthook >/dev/null 2>&1 && lefthook install || true"
 	},
 	"dependencies": {
-		"@next/third-parties": "^16.5.1",
+		"@next/third-parties": "^16.5.3",
 		"@octokit/types": "^19.0.0",
 		"@praha/byethrow": "^0.13.0",
 		"@t3-oss/env-nextjs": "^0.13.11",
 		"@yamada-ui/react": "^2.3.5",
-		"next": "^16.5.1",
+		"next": "^16.5.3",
 		"nuqs": "^2.10.3",
 		"octokit": "^5.0.7",
 		"react": "^19.3.1",
@@ -37,21 +37,21 @@
 		"valibot": "^1.6.0"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.10",
+		"@biomejs/biome": "^2.6.12",
 		"@types/node": "^26.6.12",
-		"@types/react": "^19.3.3",
+		"@types/react": "^19.3.4",
 		"@types/react-dom": "^19.3.0",
-		"@vitejs/plugin-react": "^6.3.1",
+		"@vitejs/plugin-react": "^6.4.0",
 		"@vitest/browser-playwright": "^5.1.2",
 		"@vitest/coverage-v8": "^5.1.2",
 		"@yamada-ui/cli": "^2.1.20",
 		"babel-plugin-react-compiler": "^1.0.0",
 		"cspell": "^10.7.0",
 		"eslint": "^10.17.0",
-		"eslint-config-next": "^16.5.1",
-		"lefthook": "^2.3.2",
+		"eslint-config-next": "^16.5.3",
+		"lefthook": "^2.3.3",
 		"npm-run-all2": "^9.1.0",
-		"typescript": "^7.0.2",
+		"typescript": "^7.1.2",
 		"vitest": "^5.1.2",
 		"vitest-browser-react": "^2.3.0"
 	}
